@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Name Style Options · Mitali &amp; Animesh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Marcellus&family=Cinzel:wght@400;700;900&family=Prata&family=Allura&family=Cinzel+Decorative:wght@700;900&family=Yellowtail&family=Dancing+Script:wght@400;700&family=Alex+Brush&family=Parisienne&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ivory: #FBF8EF;
+  --paper: #FFFFF7;
+  --sage-lt: #C4D0B8;
+  --sage-dk: #7A8F68;
+  --forest: #2D5F3F;
+  --forest-dk: #1F3520;
+  --gold: #C9A96E;
+  --gold-warm: #B8956E;
+  --muted: #6B7F60;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(196,208,184,0.35), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(234,217,180,0.35), transparent 50%),
+    var(--ivory);
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Playfair Display', serif;
+}
+h1 {
+  text-align: center;
+  color: var(--forest);
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+.intro {
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.card {
+  background: var(--paper);
+  padding: 44px 40px 32px;
+  border-radius: 18px;
+  border: 1px solid var(--gold);
+  box-shadow: 0 12px 40px rgba(45,95,63,0.10);
+  text-align: center;
+}
+.name-line { line-height: 1.05; margin-bottom: 20px; }
+.tag {
+  display: inline-block;
+  padding: 5px 14px;
+  background: var(--forest);
+  color: var(--ivory);
+  font-family: 'Marcellus', serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 20px;
+}
+.desc {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 15px;
+  margin-top: 10px;
+}
+.amp { color: var(--gold-warm); }
+
+/* ========== OPTION 1 · CURRENT (Great Vibes + Playfair caps) ========== */
+.opt-1 { font-family: 'Great Vibes', cursive; font-size: 76px; color: var(--forest); }
+.opt-1 .cap {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: 0.78em;
+  color: var(--gold-warm);
+  text-transform: uppercase;
+  vertical-align: 0.14em;
+}
+
+/* ========== OPTION 2 · All Playfair Display Italic ========== */
+.opt-2 { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700; font-size: 68px; color: var(--forest); letter-spacing: 0.5px; }
+.opt-2 .cap { color: var(--gold-warm); font-weight: 900; }
+
+/* ========== OPTION 3 · Full Playfair Uppercase (MITALI & ANIMESH) ========== */
+.opt-3 { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 46px; color: var(--forest); text-transform: uppercase; letter-spacing: 6px; }
+.opt-3 .amp { font-weight: 400; font-style: italic; font-size: 0.9em; }
+
+/* ========== OPTION 4 · Cinzel (Roman serif caps) ========== */
+.opt-4 { font-family: 'Cinzel', serif; font-weight: 700; font-size: 44px; color: var(--forest-dk); letter-spacing: 5px; }
+.opt-4 .amp { font-family: 'Great Vibes', cursive; font-weight: 400; font-size: 1.3em; color: var(--gold-warm); vertical-align: -0.1em; }
+
+/* ========== OPTION 5 · Cormorant Italic + Playfair Caps ========== */
+.opt-5 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 70px; color: var(--forest); }
+.opt-5 .cap { font-family: 'Playfair Display', serif; font-weight: 900; font-style: normal; font-size: 0.95em; color: var(--gold-warm); }
+
+/* ========== OPTION 6 · Alex Brush cursive (thinner, romantic) ========== */
+.opt-6 { font-family: 'Alex Brush', cursive; font-size: 96px; color: var(--forest); }
+.opt-6 .cap { color: var(--gold-warm); }
+
+/* ========== OPTION 7 · Parisienne (soft, feminine cursive) ========== */
+.opt-7 { font-family: 'Parisienne', cursive; font-size: 76px; color: var(--forest); }
+.opt-7 .cap { color: var(--gold-warm); }
+
+/* ========== OPTION 8 · Prata (elegant serif) + Great Vibes lowercase ========== */
+.opt-8 { color: var(--forest); font-size: 62px; }
+.opt-8 .cap { font-family: 'Prata', serif; font-weight: 400; color: var(--gold-warm); }
+.opt-8 .lower { font-family: 'Great Vibes', cursive; font-size: 1.1em; }
+
+/* ========== OPTION 9 · Cinzel Decorative (ornate Roman caps) ========== */
+.opt-9 { font-family: 'Cinzel Decorative', serif; font-weight: 900; font-size: 42px; color: var(--forest-dk); letter-spacing: 4px; }
+.opt-9 .amp { font-family: 'Great Vibes', cursive; font-weight: 400; font-size: 1.4em; color: var(--gold-warm); vertical-align: -0.15em; }
+
+/* ========== OPTION 10 · Dancing Script bold ========== */
+.opt-10 { font-family: 'Dancing Script', cursive; font-weight: 700; font-size: 66px; color: var(--forest); }
+.opt-10 .cap { color: var(--gold-warm); font-weight: 700; }
+
+@media (max-width: 600px) {
+  .opt-1, .opt-6, .opt-7 { font-size: 54px; }
+  .opt-2, .opt-5, .opt-10 { font-size: 44px; }
+  .opt-3 { font-size: 30px; letter-spacing: 3px; }
+  .opt-4, .opt-9 { font-size: 28px; letter-spacing: 3px; }
+  .opt-8 { font-size: 46px; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Name Style Options</h1>
+<p class="intro">Ten variations of "Mitali &amp; Animesh" with the M and A treated as clear capital initials. Tell Claude which number wins (or which you want tweaked).</p>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="name-line opt-1"><span class="cap">M</span>itali<span class="amp">&amp;</span><span class="cap">A</span>nimesh</div>
+    <span class="tag">1 · Current — Great Vibes + Playfair caps</span>
+    <p class="desc">Flowing cursive with bold serif M and A. What's on the RSVP right now.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-2"><span class="cap">M</span>itali <span class="amp">&amp;</span> <span class="cap">A</span>nimesh</div>
+    <span class="tag">2 · Playfair Display Italic</span>
+    <p class="desc">Elegant serif italic throughout. Classic wedding-invite feel, more legible than cursive.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-3">Mitali <span class="amp">&amp;</span> Animesh</div>
+    <span class="tag">3 · Playfair — ALL UPPERCASE</span>
+    <p class="desc">MITALI &amp; ANIMESH. Formal, ceremonial. Wide letter-spacing gives it grandeur.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-4">Mitali <span class="amp">&amp;</span> Animesh</div>
+    <span class="tag">4 · Cinzel — Roman serif caps</span>
+    <p class="desc">Trajan-inspired Roman letterforms + one cursive ampersand. Very formal.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-5"><span class="cap">M</span>itali <span class="amp">&amp;</span> <span class="cap">A</span>nimesh</div>
+    <span class="tag">5 · Cormorant Italic + Playfair caps</span>
+    <p class="desc">Soft italic serif for lowercase, bold serif M and A. Warmer than Playfair alone.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-6"><span class="cap">M</span>itali<span class="amp">&amp;</span><span class="cap">A</span>nimesh</div>
+    <span class="tag">6 · Alex Brush cursive</span>
+    <p class="desc">Thinner, more delicate cursive. Feels more modern-romantic than Great Vibes.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-7"><span class="cap">M</span>itali <span class="amp">&amp;</span> <span class="cap">A</span>nimesh</div>
+    <span class="tag">7 · Parisienne</span>
+    <p class="desc">Soft, feminine cursive script. Warm and inviting.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-8"><span class="cap">M</span><span class="lower">itali</span><span class="amp">&amp;</span><span class="cap">A</span><span class="lower">nimesh</span></div>
+    <span class="tag">8 · Prata caps + Great Vibes lowercase</span>
+    <p class="desc">Serif capital + cursive lowercase. Distinct initial-cap look.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-9">MITALI <span class="amp">&amp;</span> ANIMESH</div>
+    <span class="tag">9 · Cinzel Decorative — ornate caps</span>
+    <p class="desc">Ornamented Roman capitals with subtle flourishes + cursive ampersand.</p>
+  </div>
+
+  <div class="card">
+    <div class="name-line opt-10"><span class="cap">M</span>itali <span class="amp">&amp;</span> <span class="cap">A</span>nimesh</div>
+    <span class="tag">10 · Dancing Script Bold</span>
+    <p class="desc">Casual-friendly cursive, bolder strokes than Great Vibes. Modern-personable.</p>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ganesha Ampersand · Options 7 vs 10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Marcellus&family=Parisienne&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --ivory: #FBF8EF;
+  --paper: #FFFFF7;
+  --sage-lt: #C4D0B8;
+  --sage-dk: #7A8F68;
+  --forest: #2D5F3F;
+  --forest-dk: #1F3520;
+  --gold: #C9A96E;
+  --gold-warm: #B8956E;
+  --muted: #6B7F60;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(196,208,184,0.35), transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(234,217,180,0.35), transparent 50%),
+    var(--ivory);
+  min-height: 100vh;
+  padding: 40px 20px 80px;
+  font-family: 'Playfair Display', serif;
+}
+h1 { text-align: center; color: var(--forest); font-size: 30px; margin-bottom: 6px; }
+.intro { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--muted); font-size: 16px; margin-bottom: 36px; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 22px; max-width: 780px; margin: 0 auto; }
+.card {
+  background: var(--paper);
+  padding: 48px 30px 32px;
+  border-radius: 18px;
+  border: 1px solid var(--gold);
+  box-shadow: 0 12px 40px rgba(45,95,63,0.10);
+  text-align: center;
+}
+.name-line {
+  display: flex; align-items: center; justify-content: center;
+  gap: 6px;
+  line-height: 1.05;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.tag {
+  display: inline-block;
+  padding: 5px 14px;
+  background: var(--forest);
+  color: var(--ivory);
+  font-family: 'Marcellus', serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 20px;
+}
+.desc {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+/* Ganesha SVG — inherits color from parent */
+.ganesha-amp {
+  display: inline-block;
+  vertical-align: -0.15em;
+  color: var(--gold-warm);
+  flex-shrink: 0;
+}
+
+/* Sizes vary per option so Ganesha visually matches surrounding cursive */
+.opt-7 .ganesha-amp { width: 46px; height: 60px; }
+.opt-7-color .ganesha-amp { color: var(--forest); }
+.opt-10 .ganesha-amp { width: 48px; height: 62px; }
+
+/* OPTION 7 — Parisienne cursive */
+.opt-7 {
+  font-family: 'Parisienne', cursive;
+  font-size: 82px;
+  color: var(--forest);
+}
+.opt-7 .cap { color: var(--gold-warm); }
+
+/* OPTION 10 — Dancing Script Bold */
+.opt-10 {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+  font-size: 74px;
+  color: var(--forest);
+}
+.opt-10 .cap { color: var(--gold-warm); font-weight: 700; }
+
+/* Bonus — sizes with even bigger Ganesha */
+.opt-big .ganesha-amp { width: 70px; height: 90px; }
+
+@media (max-width: 600px) {
+  .opt-7 { font-size: 54px; }
+  .opt-7 .ganesha-amp { width: 34px; height: 44px; }
+  .opt-10 { font-size: 48px; }
+  .opt-10 .ganesha-amp { width: 34px; height: 44px; }
+  .opt-big .ganesha-amp { width: 50px; height: 66px; }
+}
+
+/* Ganesha isolated preview */
+.ganesha-standalone {
+  display: flex; justify-content: center;
+  margin-bottom: 20px;
+}
+.ganesha-standalone svg { width: 100px; height: 130px; color: var(--forest); }
+</style>
+</head>
+
+<body>
+
+<h1>Ganesha Ampersand — Options 7 vs 10</h1>
+<p class="intro">Minimalist Ganesha (elephant head + trunk + ears + tikka) in place of the "&amp;". Compare both cursive styles.</p>
+
+<div class="grid">
+
+  <!-- Standalone Ganesha for close look -->
+  <div class="card">
+    <div class="ganesha-standalone">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 78" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="30" cy="3" r="1.8" fill="currentColor" stroke="none"/>
+        <path d="M 30 5 L 30 9"/>
+        <path d="M 14 24 Q 14 11 30 11 Q 46 11 46 24"/>
+        <path d="M 14 20 Q 4 22 4 34 Q 4 41 13 39"/>
+        <path d="M 46 20 Q 56 22 56 34 Q 56 41 47 39"/>
+        <path d="M 14 24 Q 14 34 20 40"/>
+        <path d="M 46 24 Q 46 34 40 40"/>
+        <circle cx="30" cy="20" r="1.5" fill="currentColor" stroke="none"/>
+        <circle cx="22" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="38" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <path d="M 30 30 Q 30 42 24 48 Q 17 54 24 62 Q 32 68 39 62"/>
+        <path d="M 25 40 L 22 45"/>
+        <path d="M 35 40 L 38 45"/>
+      </svg>
+    </div>
+    <span class="tag">Standalone Ganesha</span>
+    <p class="desc">Elephant head + fan ears + third-eye tikka + curled trunk + tusks. Line-art minimalist.</p>
+  </div>
+
+  <!-- OPTION 7 — Parisienne + Ganesha -->
+  <div class="card">
+    <div class="name-line opt-7">
+      <span><span class="cap">M</span>itali</span>
+      <svg class="ganesha-amp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 78" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="30" cy="3" r="1.8" fill="currentColor" stroke="none"/>
+        <path d="M 30 5 L 30 9"/>
+        <path d="M 14 24 Q 14 11 30 11 Q 46 11 46 24"/>
+        <path d="M 14 20 Q 4 22 4 34 Q 4 41 13 39"/>
+        <path d="M 46 20 Q 56 22 56 34 Q 56 41 47 39"/>
+        <path d="M 14 24 Q 14 34 20 40"/>
+        <path d="M 46 24 Q 46 34 40 40"/>
+        <circle cx="30" cy="20" r="1.5" fill="currentColor" stroke="none"/>
+        <circle cx="22" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="38" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <path d="M 30 30 Q 30 42 24 48 Q 17 54 24 62 Q 32 68 39 62"/>
+        <path d="M 25 40 L 22 45"/>
+        <path d="M 35 40 L 38 45"/>
+      </svg>
+      <span><span class="cap">A</span>nimesh</span>
+    </div>
+    <span class="tag">7 · Parisienne + Ganesha</span>
+    <p class="desc">Soft, feminine cursive with the elephant symbol between the names. Delicate + spiritual.</p>
+  </div>
+
+  <!-- OPTION 10 — Dancing Script Bold + Ganesha -->
+  <div class="card">
+    <div class="name-line opt-10">
+      <span><span class="cap">M</span>itali</span>
+      <svg class="ganesha-amp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 78" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="30" cy="3" r="1.8" fill="currentColor" stroke="none"/>
+        <path d="M 30 5 L 30 9"/>
+        <path d="M 14 24 Q 14 11 30 11 Q 46 11 46 24"/>
+        <path d="M 14 20 Q 4 22 4 34 Q 4 41 13 39"/>
+        <path d="M 46 20 Q 56 22 56 34 Q 56 41 47 39"/>
+        <path d="M 14 24 Q 14 34 20 40"/>
+        <path d="M 46 24 Q 46 34 40 40"/>
+        <circle cx="30" cy="20" r="1.5" fill="currentColor" stroke="none"/>
+        <circle cx="22" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="38" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <path d="M 30 30 Q 30 42 24 48 Q 17 54 24 62 Q 32 68 39 62"/>
+        <path d="M 25 40 L 22 45"/>
+        <path d="M 35 40 L 38 45"/>
+      </svg>
+      <span><span class="cap">A</span>nimesh</span>
+    </div>
+    <span class="tag">10 · Dancing Script Bold + Ganesha</span>
+    <p class="desc">Bolder, warmer cursive. Ganesha reads clearer at this weight. Casual-personable.</p>
+  </div>
+
+  <!-- BONUS · Bigger Ganesha (with Parisienne) -->
+  <div class="card">
+    <div class="name-line opt-7 opt-big">
+      <span><span class="cap">M</span>itali</span>
+      <svg class="ganesha-amp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 78" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="30" cy="3" r="1.8" fill="currentColor" stroke="none"/>
+        <path d="M 30 5 L 30 9"/>
+        <path d="M 14 24 Q 14 11 30 11 Q 46 11 46 24"/>
+        <path d="M 14 20 Q 4 22 4 34 Q 4 41 13 39"/>
+        <path d="M 46 20 Q 56 22 56 34 Q 56 41 47 39"/>
+        <path d="M 14 24 Q 14 34 20 40"/>
+        <path d="M 46 24 Q 46 34 40 40"/>
+        <circle cx="30" cy="20" r="1.5" fill="currentColor" stroke="none"/>
+        <circle cx="22" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="38" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <path d="M 30 30 Q 30 42 24 48 Q 17 54 24 62 Q 32 68 39 62"/>
+        <path d="M 25 40 L 22 45"/>
+        <path d="M 35 40 L 38 45"/>
+      </svg>
+      <span><span class="cap">A</span>nimesh</span>
+    </div>
+    <span class="tag">Bonus · Parisienne + BIGGER Ganesha</span>
+    <p class="desc">Same as #7 but Ganesha is featured larger and thicker as the centerpiece.</p>
+  </div>
+
+  <!-- BONUS · Bigger Ganesha (with Dancing Script) -->
+  <div class="card">
+    <div class="name-line opt-10 opt-big">
+      <span><span class="cap">M</span>itali</span>
+      <svg class="ganesha-amp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 78" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="30" cy="3" r="1.8" fill="currentColor" stroke="none"/>
+        <path d="M 30 5 L 30 9"/>
+        <path d="M 14 24 Q 14 11 30 11 Q 46 11 46 24"/>
+        <path d="M 14 20 Q 4 22 4 34 Q 4 41 13 39"/>
+        <path d="M 46 20 Q 56 22 56 34 Q 56 41 47 39"/>
+        <path d="M 14 24 Q 14 34 20 40"/>
+        <path d="M 46 24 Q 46 34 40 40"/>
+        <circle cx="30" cy="20" r="1.5" fill="currentColor" stroke="none"/>
+        <circle cx="22" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <circle cx="38" cy="26" r="1" fill="currentColor" stroke="none"/>
+        <path d="M 30 30 Q 30 42 24 48 Q 17 54 24 62 Q 32 68 39 62"/>
+        <path d="M 25 40 L 22 45"/>
+        <path d="M 35 40 L 38 45"/>
+      </svg>
+      <span><span class="cap">A</span>nimesh</span>
+    </div>
+    <span class="tag">Bonus · Dancing Script + BIGGER Ganesha</span>
+    <p class="desc">Bolder cursive with Ganesha as a prominent centerpiece.</p>
+  </div>
+
+</div>
+
+</body>
+</html>

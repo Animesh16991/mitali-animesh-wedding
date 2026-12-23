@@ -1,0 +1,19 @@
+# Deploy artifacts (built on demand from source, not versioned)
+*.zip
+
+# Intermediate deploy mirror — the real deploy source lives in
+# data/invites/save-the-date/deploy/planner/
+planner-deploy/
+
+# Legacy US-era references (project pivoted from Seattle USA to India in 2026)
+data/_archive/us-era/
+data/venue/Trillium_farms_pricing.pdf
+
+# Standard ignores
+.env
+.env.*
+.DS_Store
+Thumbs.db
+node_modules/
+.netlify/
+*.log

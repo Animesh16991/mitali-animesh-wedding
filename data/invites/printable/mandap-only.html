@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mandap Invitation · Mitali &amp; Animesh · Sun Jan 24, 2027</title>
+<meta name="description" content="Mandap invitation · Mitali & Animesh · Sunday Jan 24, 2027 · Trillium Nursery Farm, Redmond WA" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Marcellus&family=Kalam&display=swap" rel="stylesheet" />
+
+<style>
+:root {
+  --ivory: #FBF8EF;
+  --ivory-warm: #F7F1E1;
+  --paper: #FFFFF7;
+  --sage: #9CAF88;
+  --sage-lt: #C4D0B8;
+  --sage-dk: #7A8F68;
+  --forest: #2D5F3F;
+  --forest-dk: #1F3520;
+  --emerald: #285943;
+  --gold: #C9A96E;
+  --gold-lt: #E5CC8F;
+  --gold-warm: #B8956E;
+  --champagne: #EAD9B4;
+  --blush: #F5D5D0;
+  --ink: #1A2E1A;
+  --muted: #6B7F60;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+@page { size: 5in 7in; margin: 0; }
+
+body {
+  background:
+    radial-gradient(circle at 30% 20%, rgba(196,208,184,0.20), transparent 60%),
+    radial-gradient(circle at 70% 80%, rgba(234,217,180,0.15), transparent 60%),
+    #EFE7D3;
+  color: var(--ink);
+  font-family: 'Cormorant Garamond', serif;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 24px;
+}
+
+.print-hint {
+  text-align: center;
+  font-family: 'Marcellus', serif;
+  color: var(--forest);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  background: var(--paper);
+  border: 1px solid var(--sage);
+  border-radius: 30px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+.print-hint kbd {
+  padding: 2px 8px;
+  background: var(--forest);
+  color: var(--champagne);
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin: 0 4px;
+}
+.tier-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--emerald);
+  color: var(--champagne);
+  border-radius: 12px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-family: 'Marcellus', serif;
+  text-transform: uppercase;
+  margin-left: 8px;
+}
+
+.invite {
+  width: 5in;
+  height: 7in;
+  background: radial-gradient(circle at center, var(--paper), var(--ivory-warm));
+  border: 1px solid var(--gold);
+  box-shadow:
+    0 40px 100px rgba(31,53,32,0.20),
+    inset 0 0 0 8px var(--paper),
+    inset 0 0 0 9px var(--gold-lt),
+    inset 0 0 0 14px var(--paper);
+  position: relative;
+  padding: 0.45in 0.4in;
+  display: flex; flex-direction: column;
+  align-items: center; text-align: center;
+  overflow: hidden;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.corner { position: absolute; width: 0.7in; height: 0.7in; pointer-events: none; opacity: 0.9; }
+.corner.tl { top: 0.15in; left: 0.15in; }
+.corner.tr { top: 0.15in; right: 0.15in; transform: scaleX(-1); }
+.corner.bl { bottom: 0.15in; left: 0.15in; transform: scaleY(-1); }
+.corner.br { bottom: 0.15in; right: 0.15in; transform: scale(-1,-1); }
+
+.eyebrow {
+  font-family: 'Marcellus', serif;
+  font-size: 8.5pt;
+  letter-spacing: 4.5pt;
+  color: var(--sage-dk);
+  text-transform: uppercase;
+  margin-top: 0.1in;
+  margin-bottom: 0.1in;
+}
+
+.monogram {
+  width: 0.85in; height: 0.85in;
+  margin: 0.05in 0 0.1in;
+}
+
+.invite-line {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 11pt;
+  color: var(--muted);
+  margin: 0.03in 0;
+  letter-spacing: 0.5pt;
+}
+
+.names {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40pt;
+  color: var(--forest);
+  line-height: 1;
+  margin: 0.1in 0 0.06in;
+  letter-spacing: 0.5pt;
+}
+.names .amp {
+  color: var(--gold-warm);
+  font-size: 34pt;
+  margin: 0 3pt;
+}
+
+.tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 11pt;
+  color: var(--muted);
+  margin-bottom: 0.15in;
+}
+
+.divider-flourish {
+  margin: 0.15in auto 0.12in;
+  display: flex; align-items: center; justify-content: center;
+  gap: 6px;
+  height: 12px;
+}
+.divider-flourish .df-line {
+  width: 0.6in; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.divider-flourish .df-flower {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 1px solid var(--sage);
+  position: relative;
+}
+.divider-flourish .df-flower::after {
+  content: '';
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 3px; height: 3px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+.divider-flourish .df-leaf {
+  width: 10px; height: 6px;
+  background: var(--sage);
+  border-radius: 100% 0 100% 0;
+  transform: rotate(-15deg);
+}
+.divider-flourish .df-leaf.r { transform: rotate(15deg); border-radius: 0 100% 0 100%; }
+
+/* Single-event highlight box (mandap only) */
+.event-hero {
+  margin: 0.15in 0;
+  padding: 0.15in 0.2in;
+  background: linear-gradient(135deg, var(--forest) 0%, var(--emerald) 100%);
+  color: var(--paper);
+  border-radius: 8px;
+  width: 100%;
+}
+.event-day {
+  font-family: 'Marcellus', serif;
+  font-size: 9pt;
+  letter-spacing: 4pt;
+  color: var(--gold-lt);
+  text-transform: uppercase;
+  margin-bottom: 0.05in;
+}
+.event-num {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: 44pt;
+  color: var(--champagne);
+  line-height: 1;
+  letter-spacing: 6pt;
+  margin: 0.03in 0;
+}
+.event-month {
+  font-family: 'Marcellus', serif;
+  font-size: 11pt;
+  letter-spacing: 6pt;
+  color: var(--gold-lt);
+  text-transform: uppercase;
+}
+.event-year {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 10pt;
+  color: var(--blush);
+  margin-top: 0.03in;
+}
+.event-title {
+  margin-top: 0.1in;
+  padding-top: 0.08in;
+  border-top: 1px solid rgba(234,217,180,0.4);
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 14pt;
+  color: var(--paper);
+}
+.event-time {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 11pt;
+  color: var(--champagne);
+  margin-top: 0.03in;
+  letter-spacing: 1pt;
+}
+
+.venue {
+  margin-top: 0.15in;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 10pt;
+  color: var(--forest);
+  letter-spacing: 0.3pt;
+  line-height: 1.4;
+}
+.venue-name {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 12pt;
+  color: var(--forest-dk);
+  margin-top: 0.03in;
+  letter-spacing: 0.5pt;
+}
+.venue-address {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 9pt;
+  color: var(--muted);
+  margin-top: 0.02in;
+}
+
+.rsvp-block {
+  margin-top: 0.15in;
+  padding: 0.08in 0.2in;
+  border: 1px dashed var(--gold);
+  border-radius: 6px;
+  background: rgba(251, 248, 239, 0.6);
+  width: 88%;
+}
+.rsvp-label {
+  font-family: 'Marcellus', serif;
+  font-size: 8pt;
+  letter-spacing: 3pt;
+  color: var(--sage-dk);
+  text-transform: uppercase;
+  margin-bottom: 0.03in;
+}
+.rsvp-url {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 10pt;
+  color: var(--forest);
+  font-style: italic;
+  letter-spacing: 0.5pt;
+}
+
+.footnote {
+  margin-top: auto;
+  padding-top: 0.1in;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 8pt;
+  color: var(--muted);
+  letter-spacing: 0.5pt;
+}
+.footnote .heart {
+  color: var(--gold-warm);
+  font-family: 'Great Vibes', cursive;
+  font-size: 12pt;
+  font-style: normal;
+}
+
+@media print {
+  html, body { background: white !important; padding: 0 !important; margin: 0 !important; gap: 0 !important; }
+  .print-hint { display: none !important; }
+  .invite { box-shadow: none !important; page-break-after: always; margin: 0 !important; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="print-hint">🖨 Mandap-only variant (for office guests) <span class="tier-badge">Tier: Mandap-Only</span> · Ctrl+P · 5×7 in · No margins</div>
+
+<article class="invite">
+
+  <div class="corner tl">
+    <svg viewBox="0 0 100 100" width="100%" height="100%">
+      <path d="M 50 92 Q 40 75 30 55 Q 25 40 40 30" stroke="#7A8F68" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="40" cy="65" rx="7" ry="3.5" fill="#9CAF88" transform="rotate(-30 40 65)"/>
+      <ellipse cx="28" cy="50" rx="7" ry="3.5" fill="#7A8F68" transform="rotate(-45 28 50)"/>
+      <ellipse cx="45" cy="40" rx="6" ry="3" fill="#9CAF88" transform="rotate(-20 45 40)"/>
+      <circle cx="40" cy="30" r="7" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8"/>
+      <circle cx="40" cy="30" r="1.8" fill="#C9A96E"/>
+      <circle cx="58" cy="42" r="6" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8"/>
+      <circle cx="58" cy="42" r="1.4" fill="#C9A96E"/>
+      <circle cx="52" cy="20" r="5" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8"/>
+      <circle cx="52" cy="20" r="1.2" fill="#C9A96E"/>
+    </svg>
+  </div>
+
+  <div class="corner tr">
+    <svg viewBox="0 0 100 100" width="100%" height="100%">
+      <g transform="translate(50 42)">
+        <path d="M 0 -18 L -16 10 L 16 10 Z" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8"/>
+        <path d="M 0 -18 L -16 10 L 0 3 Z" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8" opacity="0.9"/>
+        <path d="M 0 -18 L 16 10 L 0 3 Z" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8" opacity="0.9"/>
+        <circle cx="0" cy="-2" r="2.5" fill="#C9A96E"/>
+      </g>
+      <ellipse cx="42" cy="65" rx="9" ry="3.5" fill="#9CAF88" transform="rotate(-25 42 65)"/>
+      <ellipse cx="60" cy="65" rx="9" ry="3.5" fill="#7A8F68" transform="rotate(25 60 65)"/>
+    </svg>
+  </div>
+
+  <div class="corner bl">
+    <svg viewBox="0 0 100 100" width="100%" height="100%">
+      <path d="M 92 92 Q 72 72 55 50 Q 40 32 22 18" stroke="#7A8F68" stroke-width="1.2" fill="none"/>
+      <g fill="#9CAF88" opacity="0.9">
+        <ellipse cx="78" cy="72" rx="7" ry="5" transform="rotate(30 78 72)"/>
+        <ellipse cx="58" cy="52" rx="7" ry="5" transform="rotate(40 58 52)"/>
+        <ellipse cx="38" cy="28" rx="7" ry="5" transform="rotate(35 38 28)"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="corner br">
+    <svg viewBox="0 0 100 100" width="100%" height="100%">
+      <path d="M 50 92 Q 40 78 35 62 Q 30 48 38 32" stroke="#7A8F68" stroke-width="1.2" fill="none"/>
+      <ellipse cx="26" cy="60" rx="7" ry="3.5" fill="#9CAF88" transform="rotate(-30 26 60)"/>
+      <ellipse cx="48" cy="52" rx="7" ry="3.5" fill="#7A8F68" transform="rotate(30 48 52)"/>
+      <circle cx="38" cy="32" r="7" fill="#FFFFF7" stroke="#9CAF88" stroke-width="0.8"/>
+      <circle cx="38" cy="32" r="1.6" fill="#C9A96E"/>
+    </svg>
+  </div>
+
+  <div class="eyebrow">— With the blessings of our families —</div>
+
+  <img src="../../../assets/icons/monogram-botanical.svg" alt="M &amp; A monogram" class="monogram" />
+
+  <div class="invite-line">You are warmly invited to celebrate the wedding of</div>
+
+  <div class="names">Mitali<span class="amp">&amp;</span>Animesh</div>
+
+  <div class="tagline">Join us for the mandap and lunch</div>
+
+  <div class="event-hero">
+    <div class="event-day">Sunday</div>
+    <div class="event-num">24</div>
+    <div class="event-month">January</div>
+    <div class="event-year">Two Thousand Twenty-Seven</div>
+    <div class="event-title">Mandap &amp; Lunch</div>
+    <div class="event-time">9 AM — 4 PM · pheras at 10:40 AM</div>
+  </div>
+
+  <div class="venue">
+    at the beautiful
+    <span class="venue-name">Trillium Nursery Farm</span>
+    <span class="venue-address">8335 196th Ave NE · Redmond, WA 98053</span>
+  </div>
+
+  <div class="rsvp-block">
+    <div class="rsvp-label">— Kindly RSVP —</div>
+    <div class="rsvp-url">at the link inside</div>
+  </div>
+
+  <div class="footnote">
+    <span class="heart">with love</span><br/>
+    Mitali &amp; Animesh
+  </div>
+
+</article>
+
+</body>
+</html>
